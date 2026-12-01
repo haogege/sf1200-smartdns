@@ -1756,7 +1756,6 @@ globalmediaoutreach.com
 globalmuseumoncommunism.org
 globalnewstv.com.tw
 globalr2p.org
-globalrescue.net
 globaltm.org
 globalvoices.org
 globalvoicesonline.org
@@ -2064,7 +2063,6 @@ gstc.com.tw
 gstf.org
 gts-vpn.com
 guaguass.com
-guancha.org
 guangming.com.my
 guardster.com
 guishan.org
@@ -2482,7 +2480,6 @@ jigsy.com
 jihadology.net
 jiji.com
 jinbushe.org
-jingpin.org
 jingsim.org
 jinpianwang.com
 jinroukong.com
@@ -2639,7 +2636,6 @@ lesoir.be
 letscorp.net
 lflinkup.com
 lflinkup.net
-lhakar.org
 lhasocialwork.org
 liangyou.net
 lianyue.net
@@ -3776,7 +3772,6 @@ shooshtime.com
 shop2000.com.tw
 shopee.tw
 shopping.com
-showhaotu.com
 showtime.jp
 shuaiapi.com
 shutterstock.com
@@ -3967,7 +3962,6 @@ streema.com
 strikingly.com
 stripchat.cam
 strongvpn.com
-student.tw
 studentsforafreetibet.org
 studybuddhism.com
 stupidvideos.com
@@ -4032,7 +4026,6 @@ tagesschau.de
 tagwalk.com
 taipeitimes.com
 taisounds.com
-taiwan-sex.com
 taiwanbible.com
 taiwancon.com
 taiwandaily.net
@@ -4089,6 +4082,7 @@ tdm.com.mo
 tdtv.com.tw
 teachparentstech.org
 teamamericany.com
+teamorouter.com
 techbang.com
 techcrunch.com
 technews.tw
@@ -4499,7 +4493,6 @@ us.to
 us.weibo.com
 usagm.gov
 usaip.eu
-usefreevpn.com
 usercontent.goog
 usfk.mil
 ushmm.org
@@ -4970,7 +4963,6 @@ yuntipub.com
 yuvutu.com
 ywpw.com
 yx51.net
-yyii.org
 yysub.net
 yzzk.com
 z-lib.fm
