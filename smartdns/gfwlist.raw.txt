@@ -78,6 +78,7 @@
 51cg1.com
 51jav.org
 51luoben.com
+51papaya.com
 521danmei.com
 5278.cc
 5299.tv
@@ -182,6 +183,7 @@ agoogleaday.com
 ai.google
 ai.ls
 ai.studio
+aicu.cc
 aihub.top
 aiph.net
 airitilibrary.com
@@ -330,6 +332,7 @@ areca-backup.org
 arena.ai
 arena.taipei
 arethusa.su
+arhivach.ng
 arlingtoncemetery.mil
 army.mil
 art4tibet1998.org
@@ -703,6 +706,7 @@ businesstoday.com.tw
 businessweek.com
 businessweekly.com.tw
 busytrade.com
+buygpt.pro
 buzzfeed.com
 buzzhand.com
 buzzorange.com
@@ -981,6 +985,7 @@ coat.co.jp
 cobinhood.com
 code.jquery.com
 coderxi.com
+cohere.com
 coinbase.com
 coinbene.com
 coinegg.com
@@ -1100,6 +1105,7 @@ dalailamatrust.org
 dalailamavisit.org.nz
 dalailamaworld.com
 daliulian.org
+danmakus.com
 daolan.net
 darmau.co
 dashlane.com
@@ -1244,6 +1250,7 @@ dtiblog.com
 dtic.mil
 dtku41.xyz
 dubox.com
+duck.ai
 duckdns.org
 duckduckgo.com
 dudupro.com
@@ -1555,7 +1562,6 @@ foreignpolicy.com
 forum.slime.com.tw
 forum.tvb.com
 forum4hk.com
-fotile.me
 fourface.nodesnoop.com
 foxgay.com
 foxnewsplayer-a.akamaihd.net
@@ -1667,6 +1673,7 @@ galstars.net
 gamebase.com.tw
 gamejolt.com
 gamer.com.tw
+gamma.app
 gamousa.com
 ganges.com
 ganjing.com
@@ -2283,7 +2290,6 @@ huobipro.com
 huping.net
 hurriyet.com.tr
 hut2.ru
-hutianyi.net
 hutong9.net
 huyandex.com
 hwadzan.tw
@@ -2472,7 +2478,6 @@ jdwsy.com
 jendow.com.tw
 jetos.com
 jex.com
-jhelab.org
 jiangweiping.com
 jiehua.cz
 jifangge.com
@@ -2851,7 +2856,6 @@ miami-airport.com
 microvpn.com
 middle-way.net
 midphoto.com
-mihk.hk
 mihr.com
 mikanani.me
 mike.cz.cc
@@ -3038,6 +3042,7 @@ ned.org
 nengcard.com
 neo.com.tw
 neodb.social
+neoforged.net
 nephobox.com
 netbirds.com
 netflav.com
@@ -3136,7 +3141,6 @@ now.com
 nownews.com
 npa.go.jp
 npm.edu.tw
-npnt.me
 nqu.edu.tw
 nrk.no
 ns01.biz
@@ -3267,7 +3271,6 @@ orgasm.com
 orgfree.com
 oricon.co.jp
 orientaldaily.com.my
-orn.jp
 osfoora.com
 osm.tw
 osmand.net
@@ -3522,6 +3525,7 @@ puuko.com
 pximg.net
 python.com
 python.com.tw
+qgcmz.com
 qgirl.com.tw
 qhigh.com
 qi-gong.me
@@ -3872,6 +3876,7 @@ sora.com
 sosreader.com
 sotwe.com
 soul-plus.net
+soulogic.com
 soundcloud.com
 soundofhope.kr
 soundofhope.org
@@ -3882,6 +3887,7 @@ south-plus.net
 south-plus.org
 southnews.com.tw
 sowers.org.hk
+spacedesk.net
 spaces.hightail.com
 spankbang.com
 spankingtube.com
@@ -3908,7 +3914,6 @@ ssglobal.co
 sspanel.net
 sspanel.org
 ssr.tools
-ssrshare.us
 sstm.moe
 sstmlt.moe
 sstmlt.net
@@ -4071,7 +4076,6 @@ tbswd.org
 tbtemple.org.uk
 tbthouston.org
 tccwonline.org
-tcewf.org
 tchrd.org
 tcmb.culture.tw
 tcmbdata.culture.tw
@@ -4134,6 +4138,7 @@ thehousenews.com
 thehun.net
 theinitium.com
 thelallantop.com
+themoviedb.org
 thenewslens.com
 thepiratebay.ee
 thepiratebay.org
@@ -4293,6 +4298,7 @@ tor.eff.org
 tor.updatestar.com
 torguard.net
 torproject.org
+torrentleech.org
 torrentprivacy.com
 torrentz.eu
 tortoisesvn.net
@@ -4424,7 +4430,6 @@ twittertim.es
 twitturk.com
 twitturly.com
 twitvid.com
-twiyia.com
 twnorth.org.tw
 twskype.com
 twt.tl
@@ -4437,6 +4442,7 @@ tyc.edu.tw
 tycool.com
 typekit.net
 typepad.com
+typesafe.ai
 typeset.io
 u15.info
 u9un.com
@@ -4510,7 +4516,6 @@ uvwxyz.xyz
 uwants.com
 uyghur-archive.com
 uyghur-j.org
-uyghur.co.uk
 uyghuraa.org
 uyghuramerican.org
 uyghurcongress.org
@@ -4570,6 +4575,7 @@ vjav.com
 vjmedia.com.hk
 vllcs.org
 vnet.link
+vo.live
 voa-11.akacast.akamaistream.net
 voa.mobi
 voacantonese.com
@@ -4632,6 +4638,7 @@ w.wiki
 wa.me
 waffle1999.com
 wahas.com
+waifulabs.com
 waikeung.org
 wailaike.net
 wallet.google
@@ -4827,7 +4834,6 @@ xiaochuncnjp.com
 xiaohexie.com
 xiaoma.org
 xiaomi.eu
-xiaoxue.iis.sinica.edu.tw
 xicons.org
 xiezhua.com
 xihua.es
@@ -4850,6 +4856,7 @@ xn--90wwvt03e.com
 xn--czq75pvv1aj5c.org
 xn--ngstr-lra8j.com
 xn--p8j9a0d9c9a.xn--q9jyb4c
+xn--tiq30f9x7a5ym3tz.com
 xn--u2u927b.com
 xnxx-cdn.com
 xnxx.com
@@ -4949,6 +4956,7 @@ youtubeeducation.com
 youtubegaming.com
 youtubekids.com
 youversion.com
+youversionapi.com
 youxu.info
 yt.be
 ytht.net
