@@ -974,7 +974,6 @@ cnbbnews.wordpress.com
 cnbc.com
 cnd.org
 cnex.org.cn
-cnineu.com
 cnnews.chosun.com
 cnpolitics.org
 cnproxy.com
@@ -1640,7 +1639,6 @@ ftp1.biz
 ftv.com.tw
 ftvnews.com.tw
 fucd.com
-fuckgfw.org
 fulione.com
 fulue.com
 funp.com
@@ -2531,6 +2529,7 @@ kagyumonlam.org
 kagyunews.com.hk
 kagyuoffice.org
 kagyuoffice.org.tw
+kaigpt.ai
 kakao.com
 kakaocdn.net
 kakaocorp.com
@@ -2783,7 +2782,6 @@ matome-plus.com
 matome-plus.net
 matrix.org
 matters.news
-matters.town
 maxai.co
 maxing.jp
 mayimayi.com
@@ -4692,6 +4690,7 @@ weiming.info
 weiquanwang.org
 weisuo.ws
 weitt.us
+welib.gl
 welovecock.com
 wemigrate.org
 wengewang.com
